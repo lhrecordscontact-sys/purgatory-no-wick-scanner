@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T15:10:23.353639+00:00",
+  "generated_utc": "2026-12-02T15:26:42.366441+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2193,
+  "coverage_pass": 2194,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -690,11 +690,11 @@
         }
       },
       "holdout": {
-        "trades": 9,
-        "wins": 4,
-        "win_rate": 44.44,
-        "net_profit": 2.29,
-        "profit_factor": 1.384,
+        "trades": 10,
+        "wins": 5,
+        "win_rate": 50.0,
+        "net_profit": 2.83,
+        "profit_factor": 1.475,
         "worst_single_symbol_drawdown_pct": 0.57,
         "loss_reasons": {
           "session_close": 2,
@@ -703,11 +703,11 @@
         }
       },
       "last_week": {
-        "trades": 2,
-        "wins": 1,
-        "win_rate": 50.0,
-        "net_profit": -1.09,
-        "profit_factor": 0.243,
+        "trades": 3,
+        "wins": 2,
+        "win_rate": 66.67,
+        "net_profit": -0.55,
+        "profit_factor": 0.618,
         "worst_single_symbol_drawdown_pct": 0.29,
         "loss_reasons": {
           "session_close": 0,
@@ -2780,11 +2780,11 @@
     },
     "ema9_pullback": {
       "initial_cash": 500.0,
-      "ending_cash": 502.43,
-      "net_profit": 2.43,
-      "trades": 8,
-      "wins": 4,
-      "win_rate": 50.0,
+      "ending_cash": 502.97,
+      "net_profit": 2.97,
+      "trades": 9,
+      "wins": 5,
+      "win_rate": 55.56,
       "skipped_overlapping_or_unaffordable": 1,
       "max_drawdown_pct": 0.6,
       "target_1000_reached": false,
@@ -2860,6 +2860,15 @@
           "shares": 1,
           "net_pnl": -1.44,
           "ending_cash": 502.43
+        },
+        {
+          "symbol": "NVDA",
+          "entry_time": "2026-12-02 10:20:00-05:00",
+          "exit_time": "2026-12-02 10:25:00-05:00",
+          "side": "PUT",
+          "shares": 1,
+          "net_pnl": 0.54,
+          "ending_cash": 502.97
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
