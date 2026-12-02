@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T17:40:56.932123+00:00",
+  "generated_utc": "2026-12-02T17:57:17.447211+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2202,
+  "coverage_pass": 2203,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -286,26 +286,26 @@
       },
       "holdout": {
         "trades": 24,
-        "wins": 8,
-        "win_rate": 33.33,
-        "net_profit": -8.27,
-        "profit_factor": 0.675,
+        "wins": 7,
+        "win_rate": 29.17,
+        "net_profit": -9.11,
+        "profit_factor": 0.648,
         "worst_single_symbol_drawdown_pct": 1.96,
         "loss_reasons": {
-          "session_close": 1,
+          "session_close": 2,
           "stop": 15,
           "target": 0
         }
       },
       "last_week": {
         "trades": 5,
-        "wins": 2,
-        "win_rate": 40.0,
-        "net_profit": -3.76,
-        "profit_factor": 0.215,
+        "wins": 1,
+        "win_rate": 20.0,
+        "net_profit": -4.6,
+        "profit_factor": 0.117,
         "worst_single_symbol_drawdown_pct": 0.5,
         "loss_reasons": {
-          "session_close": 0,
+          "session_close": 1,
           "stop": 3
         }
       },
@@ -487,26 +487,26 @@
       },
       "holdout": {
         "trades": 24,
-        "wins": 8,
-        "win_rate": 33.33,
-        "net_profit": -8.27,
-        "profit_factor": 0.675,
+        "wins": 7,
+        "win_rate": 29.17,
+        "net_profit": -9.11,
+        "profit_factor": 0.648,
         "worst_single_symbol_drawdown_pct": 1.96,
         "loss_reasons": {
-          "session_close": 1,
+          "session_close": 2,
           "stop": 15,
           "target": 0
         }
       },
       "last_week": {
         "trades": 5,
-        "wins": 2,
-        "win_rate": 40.0,
-        "net_profit": -3.76,
-        "profit_factor": 0.215,
+        "wins": 1,
+        "win_rate": 20.0,
+        "net_profit": -4.6,
+        "profit_factor": 0.117,
         "worst_single_symbol_drawdown_pct": 0.5,
         "loss_reasons": {
-          "session_close": 0,
+          "session_close": 1,
           "stop": 3
         }
       },
@@ -1587,13 +1587,13 @@
     },
     "rvol_0_8": {
       "initial_cash": 500.0,
-      "ending_cash": 489.52,
-      "net_profit": -10.48,
+      "ending_cash": 488.68,
+      "net_profit": -11.32,
       "trades": 17,
-      "wins": 4,
-      "win_rate": 23.53,
+      "wins": 3,
+      "win_rate": 17.65,
       "skipped_overlapping_or_unaffordable": 7,
-      "max_drawdown_pct": 2.88,
+      "max_drawdown_pct": 2.96,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -1743,11 +1743,11 @@
         {
           "symbol": "HOOD",
           "entry_time": "2026-12-02 11:05:00-05:00",
-          "exit_time": "2026-12-02 12:55:00-05:00",
+          "exit_time": "2026-12-02 13:10:00-05:00",
           "side": "CALL",
           "shares": 3,
-          "net_pnl": 0.42,
-          "ending_cash": 489.52
+          "net_pnl": -0.42,
+          "ending_cash": 488.68
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
@@ -2287,13 +2287,13 @@
     },
     "rvol_0_8_adx_14": {
       "initial_cash": 500.0,
-      "ending_cash": 489.52,
-      "net_profit": -10.48,
+      "ending_cash": 488.68,
+      "net_profit": -11.32,
       "trades": 17,
-      "wins": 4,
-      "win_rate": 23.53,
+      "wins": 3,
+      "win_rate": 17.65,
       "skipped_overlapping_or_unaffordable": 7,
-      "max_drawdown_pct": 2.88,
+      "max_drawdown_pct": 2.96,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -2443,11 +2443,11 @@
         {
           "symbol": "HOOD",
           "entry_time": "2026-12-02 11:05:00-05:00",
-          "exit_time": "2026-12-02 12:55:00-05:00",
+          "exit_time": "2026-12-02 13:10:00-05:00",
           "side": "CALL",
           "shares": 3,
-          "net_pnl": 0.42,
-          "ending_cash": 489.52
+          "net_pnl": -0.42,
+          "ending_cash": 488.68
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
