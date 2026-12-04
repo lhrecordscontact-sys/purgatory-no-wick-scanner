@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T14:44:16.729727+00:00",
+  "generated_utc": "2026-12-04T15:00:47.793222+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2369,
+  "coverage_pass": 2370,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -645,28 +645,28 @@
         }
       },
       "holdout": {
-        "trades": 15,
+        "trades": 17,
         "wins": 3,
-        "win_rate": 20.0,
-        "net_profit": -18.3,
-        "profit_factor": 0.168,
+        "win_rate": 17.65,
+        "net_profit": -19.83,
+        "profit_factor": 0.157,
         "worst_single_symbol_drawdown_pct": 1.6,
         "loss_reasons": {
-          "session_close": 1,
-          "stop": 11,
+          "session_close": 2,
+          "stop": 12,
           "target": 0
         }
       },
       "last_week": {
-        "trades": 6,
+        "trades": 8,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -10.1,
+        "net_profit": -11.63,
         "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.72,
         "loss_reasons": {
-          "session_close": 1,
-          "stop": 5
+          "session_close": 2,
+          "stop": 6
         }
       },
       "symbols_completed": 14
@@ -2544,13 +2544,13 @@
     },
     "vwap_reclaim": {
       "initial_cash": 500.0,
-      "ending_cash": 487.42,
-      "net_profit": -12.58,
-      "trades": 12,
+      "ending_cash": 485.89,
+      "net_profit": -14.11,
+      "trades": 14,
       "wins": 3,
-      "win_rate": 25.0,
+      "win_rate": 21.43,
       "skipped_overlapping_or_unaffordable": 3,
-      "max_drawdown_pct": 2.52,
+      "max_drawdown_pct": 2.82,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -2660,6 +2660,24 @@
           "shares": 1,
           "net_pnl": -2.44,
           "ending_cash": 487.42
+        },
+        {
+          "symbol": "IWM",
+          "entry_time": "2026-12-04 09:45:00-05:00",
+          "exit_time": "2026-12-04 09:45:00-05:00",
+          "side": "CALL",
+          "shares": 1,
+          "net_pnl": -0.92,
+          "ending_cash": 486.5
+        },
+        {
+          "symbol": "IWM",
+          "entry_time": "2026-12-04 09:55:00-05:00",
+          "exit_time": "2026-12-04 10:00:00-05:00",
+          "side": "CALL",
+          "shares": 1,
+          "net_pnl": -0.61,
+          "ending_cash": 485.89
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
