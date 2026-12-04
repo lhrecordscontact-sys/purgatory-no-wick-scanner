@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T13:01:50.382988+00:00",
+  "updated_utc": "2026-12-04T08:23:47.875196+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -26,11 +26,11 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 10,
-      "wins": 2,
-      "win_rate": 20.0,
-      "net_profit": -5.06,
-      "profit_factor": 0.543,
+      "trades": 9,
+      "wins": 1,
+      "win_rate": 11.11,
+      "net_profit": -8.67,
+      "profit_factor": 0.217,
       "worst_single_symbol_drawdown_pct": 1.11,
       "loss_reasons": {
         "session_close": 1,
@@ -40,8 +40,8 @@
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 10,
-      "baseline_holdout_profit": -5.06,
+      "baseline_trades": 9,
+      "baseline_holdout_profit": -8.67,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -58,37 +58,37 @@
       {
         "name": "wick_0_10",
         "train_trades": 46,
-        "train_net": 10.65,
-        "train_profit_factor": 1.278,
-        "net_per_trade": 0.2315
+        "train_net": 10.67,
+        "train_profit_factor": 1.279,
+        "net_per_trade": 0.232
       },
       {
         "name": "orb_break",
-        "train_trades": 45,
-        "train_net": 7.99,
-        "train_profit_factor": 1.186,
-        "net_per_trade": 0.1776
+        "train_trades": 44,
+        "train_net": 10.06,
+        "train_profit_factor": 1.246,
+        "net_per_trade": 0.2286
       },
       {
         "name": "rvol_0_8_adx_14",
         "train_trades": 48,
-        "train_net": 8.52,
-        "train_profit_factor": 1.215,
-        "net_per_trade": 0.1775
+        "train_net": 8.87,
+        "train_profit_factor": 1.226,
+        "net_per_trade": 0.1848
+      },
+      {
+        "name": "ema9_pullback",
+        "train_trades": 36,
+        "train_net": 6.54,
+        "train_profit_factor": 1.18,
+        "net_per_trade": 0.1817
       },
       {
         "name": "rvol_0_8",
         "train_trades": 43,
-        "train_net": 7.39,
-        "train_profit_factor": 1.214,
-        "net_per_trade": 0.1719
-      },
-      {
-        "name": "ema9_pullback",
-        "train_trades": 37,
-        "train_net": 4.47,
-        "train_profit_factor": 1.117,
-        "net_per_trade": 0.1208
+        "train_net": 7.75,
+        "train_profit_factor": 1.226,
+        "net_per_trade": 0.1802
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
