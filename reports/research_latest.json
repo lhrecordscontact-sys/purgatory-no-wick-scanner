@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-04T02:14:01.776934+00:00",
+  "generated_utc": "2026-12-04T02:31:21.175360+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2321,
+  "coverage_pass": 2322,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -565,27 +565,27 @@
         }
       },
       "holdout": {
-        "trades": 6,
+        "trades": 5,
         "wins": 2,
-        "win_rate": 33.33,
-        "net_profit": -3.25,
-        "profit_factor": 0.476,
-        "worst_single_symbol_drawdown_pct": 0.45,
+        "win_rate": 40.0,
+        "net_profit": -0.99,
+        "profit_factor": 0.749,
+        "worst_single_symbol_drawdown_pct": 0.44,
         "loss_reasons": {
           "session_close": 1,
-          "stop": 3,
+          "stop": 2,
           "target": 0
         }
       },
       "last_week": {
-        "trades": 2,
+        "trades": 1,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -4.48,
+        "net_profit": -2.22,
         "profit_factor": 0.0,
-        "worst_single_symbol_drawdown_pct": 0.45,
+        "worst_single_symbol_drawdown_pct": 0.44,
         "loss_reasons": {
-          "stop": 2
+          "stop": 1
         }
       },
       "symbols_completed": 14
@@ -648,7 +648,7 @@
         "trades": 15,
         "wins": 3,
         "win_rate": 20.0,
-        "net_profit": -18.35,
+        "net_profit": -18.3,
         "profit_factor": 0.168,
         "worst_single_symbol_drawdown_pct": 1.6,
         "loss_reasons": {
@@ -661,7 +661,7 @@
         "trades": 7,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -12.38,
+        "net_profit": -12.33,
         "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.81,
         "loss_reasons": {
@@ -686,27 +686,27 @@
         }
       },
       "holdout": {
-        "trades": 11,
+        "trades": 10,
         "wins": 4,
-        "win_rate": 36.36,
-        "net_profit": -1.55,
-        "profit_factor": 0.842,
+        "win_rate": 40.0,
+        "net_profit": 0.45,
+        "profit_factor": 1.058,
         "worst_single_symbol_drawdown_pct": 0.57,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 5,
+          "stop": 4,
           "target": 0
         }
       },
       "last_week": {
-        "trades": 3,
+        "trades": 2,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -5.28,
+        "net_profit": -3.28,
         "profit_factor": 0.0,
-        "worst_single_symbol_drawdown_pct": 0.4,
+        "worst_single_symbol_drawdown_pct": 0.37,
         "loss_reasons": {
-          "stop": 3
+          "stop": 2
         }
       },
       "symbols_completed": 14
@@ -2471,13 +2471,13 @@
     },
     "elite_v7_proxy": {
       "initial_cash": 500.0,
-      "ending_cash": 496.75,
-      "net_profit": -3.25,
-      "trades": 6,
+      "ending_cash": 499.01,
+      "net_profit": -0.99,
+      "trades": 5,
       "wins": 2,
-      "win_rate": 33.33,
+      "win_rate": 40.0,
       "skipped_overlapping_or_unaffordable": 0,
-      "max_drawdown_pct": 1.14,
+      "max_drawdown_pct": 0.69,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -2517,22 +2517,13 @@
           "ending_cash": 501.23
         },
         {
-          "symbol": "NVDA",
-          "entry_time": "2026-12-03 10:15:00-05:00",
-          "exit_time": "2026-12-03 10:15:00-05:00",
-          "side": "PUT",
-          "shares": 1,
-          "net_pnl": -2.26,
-          "ending_cash": 498.97
-        },
-        {
           "symbol": "TSLA",
           "entry_time": "2026-12-03 11:05:00-05:00",
           "exit_time": "2026-12-03 11:30:00-05:00",
           "side": "CALL",
           "shares": 1,
           "net_pnl": -2.22,
-          "ending_cash": 496.75
+          "ending_cash": 499.01
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
@@ -2756,13 +2747,13 @@
     },
     "ema9_pullback": {
       "initial_cash": 500.0,
-      "ending_cash": 498.59,
-      "net_profit": -1.41,
-      "trades": 10,
+      "ending_cash": 500.59,
+      "net_profit": 0.59,
+      "trades": 9,
       "wins": 4,
-      "win_rate": 40.0,
+      "win_rate": 44.44,
       "skipped_overlapping_or_unaffordable": 1,
-      "max_drawdown_pct": 1.25,
+      "max_drawdown_pct": 0.86,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -2838,22 +2829,13 @@
           "ending_cash": 502.43
         },
         {
-          "symbol": "NVDA",
-          "entry_time": "2026-12-03 10:15:00-05:00",
-          "exit_time": "2026-12-03 10:15:00-05:00",
-          "side": "PUT",
-          "shares": 1,
-          "net_pnl": -2.0,
-          "ending_cash": 500.43
-        },
-        {
           "symbol": "TSLA",
           "entry_time": "2026-12-03 11:05:00-05:00",
           "exit_time": "2026-12-03 11:25:00-05:00",
           "side": "CALL",
           "shares": 1,
           "net_pnl": -1.84,
-          "ending_cash": 498.59
+          "ending_cash": 500.59
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
