@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T15:30:02.765261+00:00",
+  "generated_utc": "2026-12-07T16:00:07.308529+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2527,
+  "coverage_pass": 2528,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -717,11 +717,11 @@
         }
       },
       "holdout": {
-        "trades": 42,
-        "wins": 11,
-        "win_rate": 26.19,
-        "net_profit": -33.7,
-        "profit_factor": 0.383,
+        "trades": 43,
+        "wins": 12,
+        "win_rate": 27.91,
+        "net_profit": -33.55,
+        "profit_factor": 0.385,
         "worst_single_symbol_drawdown_pct": 1.66,
         "loss_reasons": {
           "session_close": 3,
@@ -730,13 +730,14 @@
         }
       },
       "last_week": {
-        "trades": 3,
-        "wins": 1,
-        "win_rate": 33.33,
-        "net_profit": -0.42,
-        "profit_factor": 0.872,
+        "trades": 4,
+        "wins": 2,
+        "win_rate": 50.0,
+        "net_profit": -0.28,
+        "profit_factor": 0.915,
         "worst_single_symbol_drawdown_pct": 0.37,
         "loss_reasons": {
+          "session_close": 0,
           "stop": 2,
           "target": 0
         }
@@ -758,11 +759,11 @@
         }
       },
       "holdout": {
-        "trades": 44,
-        "wins": 15,
-        "win_rate": 34.09,
-        "net_profit": -30.62,
-        "profit_factor": 0.422,
+        "trades": 45,
+        "wins": 16,
+        "win_rate": 35.56,
+        "net_profit": -30.48,
+        "profit_factor": 0.425,
         "worst_single_symbol_drawdown_pct": 1.66,
         "loss_reasons": {
           "session_close": 1,
@@ -771,13 +772,14 @@
         }
       },
       "last_week": {
-        "trades": 3,
-        "wins": 1,
-        "win_rate": 33.33,
-        "net_profit": -1.38,
-        "profit_factor": 0.581,
+        "trades": 4,
+        "wins": 2,
+        "win_rate": 50.0,
+        "net_profit": -1.24,
+        "profit_factor": 0.623,
         "worst_single_symbol_drawdown_pct": 0.37,
         "loss_reasons": {
+          "session_close": 0,
           "stop": 2,
           "target": 0
         }
@@ -1111,11 +1113,11 @@
     }
   },
   "champion_holdout_diagnostic": {
-    "trades": 44,
-    "wins": 15,
-    "win_rate": 34.09,
-    "net_profit": -30.62,
-    "profit_factor": 0.422,
+    "trades": 45,
+    "wins": 16,
+    "win_rate": 35.56,
+    "net_profit": -30.48,
+    "profit_factor": 0.425,
     "worst_single_symbol_drawdown_pct": 1.66,
     "loss_reasons": {
       "session_close": 1,
@@ -2743,11 +2745,11 @@
     },
     "momentum_break": {
       "initial_cash": 500.0,
-      "ending_cash": 483.64,
-      "net_profit": -16.36,
-      "trades": 21,
-      "wins": 5,
-      "win_rate": 23.81,
+      "ending_cash": 483.78,
+      "net_profit": -16.22,
+      "trades": 22,
+      "wins": 6,
+      "win_rate": 27.27,
       "skipped_overlapping_or_unaffordable": 21,
       "max_drawdown_pct": 4.3,
       "target_1000_reached": false,
@@ -2940,17 +2942,26 @@
           "shares": 1,
           "net_pnl": 2.87,
           "ending_cash": 483.64
+        },
+        {
+          "symbol": "PLTR",
+          "entry_time": "2026-12-07 10:50:00-05:00",
+          "exit_time": "2026-12-07 11:10:00-05:00",
+          "side": "PUT",
+          "shares": 1,
+          "net_pnl": 0.14,
+          "ending_cash": 483.78
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
     },
     "champion_momentum_break_rr_1p0": {
       "initial_cash": 500.0,
-      "ending_cash": 485.45,
-      "net_profit": -14.55,
-      "trades": 22,
-      "wins": 8,
-      "win_rate": 36.36,
+      "ending_cash": 485.59,
+      "net_profit": -14.41,
+      "trades": 23,
+      "wins": 9,
+      "win_rate": 39.13,
       "skipped_overlapping_or_unaffordable": 22,
       "max_drawdown_pct": 3.91,
       "target_1000_reached": false,
@@ -3152,6 +3163,15 @@
           "shares": 1,
           "net_pnl": 1.91,
           "ending_cash": 485.45
+        },
+        {
+          "symbol": "PLTR",
+          "entry_time": "2026-12-07 10:50:00-05:00",
+          "exit_time": "2026-12-07 11:10:00-05:00",
+          "side": "PUT",
+          "shares": 1,
+          "net_pnl": 0.14,
+          "ending_cash": 485.59
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
