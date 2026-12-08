@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T12:35:23.642199+00:00",
+  "updated_utc": "2026-12-08T23:48:59.816201+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -26,22 +26,22 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 8,
+      "trades": 7,
       "wins": 1,
-      "win_rate": 12.5,
-      "net_profit": -6.97,
-      "profit_factor": 0.256,
-      "worst_single_symbol_drawdown_pct": 0.77,
+      "win_rate": 14.29,
+      "net_profit": -4.91,
+      "profit_factor": 0.329,
+      "worst_single_symbol_drawdown_pct": 0.71,
       "loss_reasons": {
         "session_close": 1,
-        "stop": 6,
+        "stop": 5,
         "target": 0
       }
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 8,
-      "baseline_holdout_profit": -6.97,
+      "baseline_trades": 7,
+      "baseline_holdout_profit": -4.91,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -63,32 +63,32 @@
         "net_per_trade": 0.3023
       },
       {
-        "name": "rvol_1_adx_14",
-        "train_trades": 39,
-        "train_net": 9.69,
-        "train_profit_factor": 1.305,
-        "net_per_trade": 0.2485
-      },
-      {
         "name": "rvol_0_8",
-        "train_trades": 46,
-        "train_net": 11.05,
-        "train_profit_factor": 1.305,
-        "net_per_trade": 0.2402
+        "train_trades": 44,
+        "train_net": 11.14,
+        "train_profit_factor": 1.323,
+        "net_per_trade": 0.2532
       },
       {
         "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 12.16,
-        "train_profit_factor": 1.296,
-        "net_per_trade": 0.2384
+        "train_trades": 49,
+        "train_net": 12.25,
+        "train_profit_factor": 1.311,
+        "net_per_trade": 0.25
+      },
+      {
+        "name": "rvol_1_adx_14",
+        "train_trades": 37,
+        "train_net": 9.21,
+        "train_profit_factor": 1.301,
+        "net_per_trade": 0.2489
       },
       {
         "name": "rvol_1_0",
-        "train_trades": 35,
-        "train_net": 7.18,
-        "train_profit_factor": 1.255,
-        "net_per_trade": 0.2051
+        "train_trades": 33,
+        "train_net": 6.7,
+        "train_profit_factor": 1.248,
+        "net_per_trade": 0.203
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
