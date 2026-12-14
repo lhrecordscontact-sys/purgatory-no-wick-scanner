@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T16:30:42.647655+00:00",
+  "generated_utc": "2026-12-14T17:00:12.166182+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 2868,
+  "coverage_pass": 2869,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -697,8 +697,8 @@
         "trades": 14,
         "wins": 8,
         "win_rate": 57.14,
-        "net_profit": 6.79,
-        "profit_factor": 1.681,
+        "net_profit": 8.15,
+        "profit_factor": 1.818,
         "worst_single_symbol_drawdown_pct": 0.77,
         "loss_reasons": {
           "session_close": 0,
@@ -710,8 +710,8 @@
         "trades": 6,
         "wins": 4,
         "win_rate": 66.67,
-        "net_profit": 4.63,
-        "profit_factor": 2.092,
+        "net_profit": 5.99,
+        "profit_factor": 2.413,
         "worst_single_symbol_drawdown_pct": 0.43,
         "loss_reasons": {
           "session_close": 0,
@@ -739,8 +739,8 @@
         "trades": 49,
         "wins": 17,
         "win_rate": 34.69,
-        "net_profit": -18.49,
-        "profit_factor": 0.663,
+        "net_profit": -17.13,
+        "profit_factor": 0.688,
         "worst_single_symbol_drawdown_pct": 1.35,
         "loss_reasons": {
           "session_close": 2,
@@ -752,8 +752,8 @@
         "trades": 17,
         "wins": 8,
         "win_rate": 47.06,
-        "net_profit": 3.35,
-        "profit_factor": 1.223,
+        "net_profit": 4.71,
+        "profit_factor": 1.314,
         "worst_single_symbol_drawdown_pct": 1.12,
         "loss_reasons": {
           "session_close": 0,
@@ -2686,8 +2686,8 @@
     },
     "ema9_pullback": {
       "initial_cash": 500.0,
-      "ending_cash": 510.14,
-      "net_profit": 10.14,
+      "ending_cash": 511.5,
+      "net_profit": 11.5,
       "trades": 10,
       "wins": 7,
       "win_rate": 70.0,
@@ -2779,19 +2779,19 @@
         {
           "symbol": "MSFT",
           "entry_time": "2026-12-14 10:20:00-05:00",
-          "exit_time": "2026-12-14 11:40:00-05:00",
+          "exit_time": "2026-12-14 11:45:00-05:00",
           "side": "PUT",
           "shares": 1,
-          "net_pnl": 1.84,
-          "ending_cash": 510.14
+          "net_pnl": 3.2,
+          "ending_cash": 511.5
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
     },
     "momentum_break": {
       "initial_cash": 500.0,
-      "ending_cash": 490.0,
-      "net_profit": -10.0,
+      "ending_cash": 491.36,
+      "net_profit": -8.64,
       "trades": 23,
       "wins": 7,
       "win_rate": 30.43,
@@ -3000,11 +3000,11 @@
         {
           "symbol": "MSFT",
           "entry_time": "2026-12-14 10:20:00-05:00",
-          "exit_time": "2026-12-14 11:40:00-05:00",
+          "exit_time": "2026-12-14 11:45:00-05:00",
           "side": "PUT",
           "shares": 1,
-          "net_pnl": 1.84,
-          "ending_cash": 490.0
+          "net_pnl": 3.2,
+          "ending_cash": 491.36
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
