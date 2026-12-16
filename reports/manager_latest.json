@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T11:57:38.448174+00:00",
+  "updated_utc": "2026-12-16T20:42:18.759181+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -26,21 +26,21 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 4,
-      "wins": 1,
-      "win_rate": 25.0,
-      "net_profit": -0.94,
-      "profit_factor": 0.694,
+      "trades": 7,
+      "wins": 2,
+      "win_rate": 28.57,
+      "net_profit": -0.26,
+      "profit_factor": 0.957,
       "worst_single_symbol_drawdown_pct": 0.61,
       "loss_reasons": {
-        "stop": 3,
+        "stop": 5,
         "target": 0
       }
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 4,
-      "baseline_holdout_profit": -0.94,
+      "baseline_trades": 7,
+      "baseline_holdout_profit": -0.26,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -56,17 +56,24 @@
     "training_candidates": [
       {
         "name": "orb_break",
-        "train_trades": 42,
-        "train_net": 4.45,
-        "train_profit_factor": 1.117,
-        "net_per_trade": 0.106
+        "train_trades": 41,
+        "train_net": 2.74,
+        "train_profit_factor": 1.073,
+        "net_per_trade": 0.0668
       },
       {
-        "name": "rvol_1_adx_14",
-        "train_trades": 39,
-        "train_net": 2.03,
+        "name": "rvol_0_8_adx_14",
+        "train_trades": 51,
+        "train_net": 2.74,
         "train_profit_factor": 1.058,
-        "net_per_trade": 0.0521
+        "net_per_trade": 0.0537
+      },
+      {
+        "name": "rvol_0_8",
+        "train_trades": 46,
+        "train_net": 1.64,
+        "train_profit_factor": 1.038,
+        "net_per_trade": 0.0357
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
