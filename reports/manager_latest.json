@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T04:10:56.352227+00:00",
+  "updated_utc": "2026-12-16T00:23:19.742016+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -26,21 +26,21 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 5,
+      "trades": 4,
       "wins": 1,
-      "win_rate": 20.0,
-      "net_profit": -1.78,
-      "profit_factor": 0.573,
-      "worst_single_symbol_drawdown_pct": 0.83,
+      "win_rate": 25.0,
+      "net_profit": -0.94,
+      "profit_factor": 0.694,
+      "worst_single_symbol_drawdown_pct": 0.61,
       "loss_reasons": {
-        "stop": 4,
+        "stop": 3,
         "target": 0
       }
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 5,
-      "baseline_holdout_profit": -1.78,
+      "baseline_trades": 4,
+      "baseline_holdout_profit": -0.94,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -57,30 +57,16 @@
       {
         "name": "orb_break",
         "train_trades": 42,
-        "train_net": 4.07,
-        "train_profit_factor": 1.106,
-        "net_per_trade": 0.0969
+        "train_net": 4.45,
+        "train_profit_factor": 1.117,
+        "net_per_trade": 0.106
       },
       {
         "name": "rvol_1_adx_14",
-        "train_trades": 38,
-        "train_net": 3.44,
-        "train_profit_factor": 1.102,
-        "net_per_trade": 0.0905
-      },
-      {
-        "name": "rvol_1_0",
-        "train_trades": 34,
-        "train_net": 0.93,
-        "train_profit_factor": 1.031,
-        "net_per_trade": 0.0274
-      },
-      {
-        "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 0.41,
-        "train_profit_factor": 1.009,
-        "net_per_trade": 0.008
+        "train_trades": 39,
+        "train_net": 2.03,
+        "train_profit_factor": 1.058,
+        "net_per_trade": 0.0521
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
