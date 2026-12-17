@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T07:51:43.173760+00:00",
+  "updated_utc": "2026-12-17T14:44:33.105468+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -55,6 +55,27 @@
     "errors_count": 0,
     "training_candidates": [
       {
+        "name": "rvol_0_8_adx_14",
+        "train_trades": 53,
+        "train_net": 12.95,
+        "train_profit_factor": 1.282,
+        "net_per_trade": 0.2443
+      },
+      {
+        "name": "rvol_0_8",
+        "train_trades": 49,
+        "train_net": 9.96,
+        "train_profit_factor": 1.232,
+        "net_per_trade": 0.2033
+      },
+      {
+        "name": "rvol_1_adx_14",
+        "train_trades": 40,
+        "train_net": 6.24,
+        "train_profit_factor": 1.17,
+        "net_per_trade": 0.156
+      },
+      {
         "name": "orb_break",
         "train_trades": 41,
         "train_net": 2.74,
@@ -62,18 +83,11 @@
         "net_per_trade": 0.0668
       },
       {
-        "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 2.74,
-        "train_profit_factor": 1.058,
-        "net_per_trade": 0.0537
-      },
-      {
-        "name": "rvol_0_8",
-        "train_trades": 46,
-        "train_net": 1.64,
-        "train_profit_factor": 1.038,
-        "net_per_trade": 0.0357
+        "name": "rvol_1_0",
+        "train_trades": 37,
+        "train_net": 1.86,
+        "train_profit_factor": 1.053,
+        "net_per_trade": 0.0503
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
