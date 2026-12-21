@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T09:32:36.194580+00:00",
+  "updated_utc": "2026-12-21T19:27:03.908797+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -22,22 +22,22 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 11,
+      "trades": 10,
       "wins": 4,
-      "win_rate": 36.36,
-      "net_profit": 2.65,
-      "profit_factor": 1.308,
-      "worst_single_symbol_drawdown_pct": 0.61,
+      "win_rate": 40.0,
+      "net_profit": 4.0,
+      "profit_factor": 1.553,
+      "worst_single_symbol_drawdown_pct": 0.5,
       "loss_reasons": {
         "session_close": 0,
-        "stop": 7,
+        "stop": 6,
         "target": 0
       }
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 11,
-      "baseline_holdout_profit": 2.65,
+      "baseline_trades": 10,
+      "baseline_holdout_profit": 4.0,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
