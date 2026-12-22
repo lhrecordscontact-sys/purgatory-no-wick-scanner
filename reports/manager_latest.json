@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T19:27:03.908797+00:00",
+  "updated_utc": "2026-12-22T08:09:37.666216+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -22,22 +22,21 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 10,
-      "wins": 4,
-      "win_rate": 40.0,
-      "net_profit": 4.0,
-      "profit_factor": 1.553,
+      "trades": 8,
+      "wins": 3,
+      "win_rate": 37.5,
+      "net_profit": 1.5,
+      "profit_factor": 1.251,
       "worst_single_symbol_drawdown_pct": 0.5,
       "loss_reasons": {
-        "session_close": 0,
-        "stop": 6,
+        "stop": 5,
         "target": 0
       }
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 10,
-      "baseline_holdout_profit": 4.0,
+      "baseline_trades": 8,
+      "baseline_holdout_profit": 1.5,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -52,39 +51,39 @@
     "errors_count": 0,
     "training_candidates": [
       {
-        "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 13.52,
-        "train_profit_factor": 1.306,
-        "net_per_trade": 0.2651
-      },
-      {
-        "name": "rvol_0_8",
-        "train_trades": 48,
-        "train_net": 8.78,
-        "train_profit_factor": 1.205,
-        "net_per_trade": 0.1829
+        "name": "orb_break",
+        "train_trades": 39,
+        "train_net": 9.69,
+        "train_profit_factor": 1.298,
+        "net_per_trade": 0.2485
       },
       {
         "name": "rvol_1_adx_14",
         "train_trades": 38,
-        "train_net": 6.81,
-        "train_profit_factor": 1.194,
-        "net_per_trade": 0.1792
+        "train_net": 9.34,
+        "train_profit_factor": 1.289,
+        "net_per_trade": 0.2458
       },
       {
-        "name": "orb_break",
-        "train_trades": 39,
-        "train_net": 5.7,
-        "train_profit_factor": 1.166,
-        "net_per_trade": 0.1462
+        "name": "rvol_0_8_adx_14",
+        "train_trades": 52,
+        "train_net": 9.3,
+        "train_profit_factor": 1.203,
+        "net_per_trade": 0.1788
+      },
+      {
+        "name": "rvol_0_8",
+        "train_trades": 49,
+        "train_net": 4.56,
+        "train_profit_factor": 1.103,
+        "net_per_trade": 0.0931
       },
       {
         "name": "rvol_1_0",
         "train_trades": 36,
-        "train_net": 0.68,
-        "train_profit_factor": 1.019,
-        "net_per_trade": 0.0189
+        "train_net": 3.2,
+        "train_profit_factor": 1.099,
+        "net_per_trade": 0.0889
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
