@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T01:02:28.835799+00:00",
+  "updated_utc": "2026-12-24T07:21:51.097389+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -43,28 +43,28 @@
       "warning": "Repeated use of the same holdout overfits it; this is a diagnostic, not independent validation.",
       "live_execution_allowed": false,
       "new_experiments": [
-        "challenge_min_rvol_0p8",
-        "challenge_min_rvol_1p0",
-        "challenge_min_rvol_1p3",
-        "challenge_min_rvol_1p5",
-        "challenge_min_rvol_1p8",
-        "challenge_min_rvol_2p0",
-        "challenge_min_adx_14p0",
-        "challenge_min_adx_16p0"
+        "challenge_min_adx_20p0",
+        "challenge_min_adx_22p0",
+        "challenge_min_adx_25p0",
+        "challenge_min_adx_28p0",
+        "challenge_max_entry_extension_atr_0p5",
+        "challenge_max_entry_extension_atr_0p75",
+        "challenge_max_entry_extension_atr_1p0",
+        "challenge_max_entry_extension_atr_1p25"
       ],
       "champion_locked": "champion_momentum_break_rr_1p0",
       "promotion_requires_independent_validation": true,
       "autonomous_research_only": true
     },
     "adaptive_experiments": [
-      "challenge_min_rvol_0p8",
-      "challenge_min_rvol_1p0",
-      "challenge_min_rvol_1p3",
-      "challenge_min_rvol_1p5",
-      "challenge_min_rvol_1p8",
-      "challenge_min_rvol_2p0",
-      "challenge_min_adx_14p0",
-      "challenge_min_adx_16p0"
+      "challenge_min_adx_20p0",
+      "challenge_min_adx_22p0",
+      "challenge_min_adx_25p0",
+      "challenge_min_adx_28p0",
+      "challenge_max_entry_extension_atr_0p5",
+      "challenge_max_entry_extension_atr_0p75",
+      "challenge_max_entry_extension_atr_1p0",
+      "challenge_max_entry_extension_atr_1p25"
     ],
     "errors_count": 0,
     "training_candidates": [
