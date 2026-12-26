@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T06:21:33.153891+00:00",
+  "updated_utc": "2026-12-26T13:32:55.792590+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -15,6 +15,10 @@
     {
       "question": "Is there enough independent out-of-sample evidence?",
       "action": "Continue sequential stock batches; avoid performance claims from small samples."
+    },
+    {
+      "question": "What causes the baseline to lose after modeled costs?",
+      "action": "Compare stop exits, chop, volume and trend filters on training data."
     }
   ],
   "next_step": "Run next research batch and reassess; stop only on explicit operator decision.",
@@ -22,11 +26,11 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 11,
-      "wins": 4,
-      "win_rate": 36.36,
-      "net_profit": 3.4,
-      "profit_factor": 1.434,
+      "trades": 10,
+      "wins": 3,
+      "win_rate": 30.0,
+      "net_profit": -0.35,
+      "profit_factor": 0.955,
       "worst_single_symbol_drawdown_pct": 0.5,
       "loss_reasons": {
         "session_close": 2,
@@ -36,8 +40,8 @@
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 11,
-      "baseline_holdout_profit": 3.4,
+      "baseline_trades": 10,
+      "baseline_holdout_profit": -0.35,
       "qualified_candidates": [],
       "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
@@ -52,38 +56,46 @@
     "errors_count": 0,
     "training_candidates": [
       {
+        "name": "rvol_1_adx_14",
+        "train_trades": 38,
+        "train_net": 10.12,
+        "train_profit_factor": 1.32,
+        "net_per_trade": 0.2663
+      },
+      {
         "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 15.6,
-        "train_profit_factor": 1.365,
-        "net_per_trade": 0.3059
+        "train_trades": 52,
+        "train_net": 11.38,
+        "train_profit_factor": 1.256,
+        "net_per_trade": 0.2188
       },
       {
         "name": "rvol_0_8",
-        "train_trades": 48,
-        "train_net": 10.85,
-        "train_profit_factor": 1.263,
-        "net_per_trade": 0.226
+        "train_trades": 49,
+        "train_net": 6.63,
+        "train_profit_factor": 1.154,
+        "net_per_trade": 0.1353
       },
       {
-        "name": "rvol_1_adx_14",
-        "train_trades": 39,
-        "train_net": 6.34,
-        "train_profit_factor": 1.179,
-        "net_per_trade": 0.1626
+        "name": "orb_break",
+        "train_trades": 38,
+        "train_net": 4.81,
+        "train_profit_factor": 1.154,
+        "net_per_trade": 0.1266
       },
       {
         "name": "rvol_1_0",
-        "train_trades": 37,
-        "train_net": 1.44,
-        "train_profit_factor": 1.042,
-        "net_per_trade": 0.0389
+        "train_trades": 36,
+        "train_net": 3.97,
+        "train_profit_factor": 1.126,
+        "net_per_trade": 0.1103
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
     "questions": [
       "Why were no adaptive variations generated?",
-      "Is there enough independent out-of-sample evidence?"
+      "Is there enough independent out-of-sample evidence?",
+      "What causes the baseline to lose after modeled costs?"
     ]
   },
   "ai_review": "Disabled (free rule-based mode; no OpenAI API requests)",
