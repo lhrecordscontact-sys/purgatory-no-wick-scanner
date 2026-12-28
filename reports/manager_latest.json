@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T11:14:57.416793+00:00",
+  "updated_utc": "2026-12-28T21:35:45.041302+00:00",
   "status": "RESEARCH_ONLY",
   "live_trading_enabled": false,
   "coverage": {
@@ -9,8 +9,16 @@
   "research_status": "NOT_IMPROVING",
   "questions_and_next_actions": [
     {
+      "question": "Why were no adaptive variations generated?",
+      "action": "Verify the previous training report and candidate generator."
+    },
+    {
       "question": "Is there enough independent out-of-sample evidence?",
       "action": "Continue sequential stock batches; avoid performance claims from small samples."
+    },
+    {
+      "question": "What causes the baseline to lose after modeled costs?",
+      "action": "Compare stop exits, chop, volume and trend filters on training data."
     }
   ],
   "next_step": "Run next research batch and reassess; stop only on explicit operator decision.",
@@ -18,11 +26,11 @@
   "success_verified": false,
   "rule_based_review": {
     "baseline_holdout": {
-      "trades": 11,
-      "wins": 4,
-      "win_rate": 36.36,
-      "net_profit": 3.4,
-      "profit_factor": 1.434,
+      "trades": 10,
+      "wins": 3,
+      "win_rate": 30.0,
+      "net_profit": -0.35,
+      "profit_factor": 0.955,
       "worst_single_symbol_drawdown_pct": 0.5,
       "loss_reasons": {
         "session_close": 2,
@@ -32,71 +40,62 @@
     },
     "improvement_agent": {
       "status": "NOT_IMPROVING",
-      "baseline_trades": 11,
-      "baseline_holdout_profit": 3.4,
+      "baseline_trades": 10,
+      "baseline_holdout_profit": -0.35,
       "qualified_candidates": [],
-      "candidates_checked": 31,
+      "candidates_checked": 23,
       "next_action": "Inspect loss reasons; test entry filters, exits, risk/reward and market regimes on identical historical windows.",
       "warning": "Repeated use of the same holdout overfits it; this is a diagnostic, not independent validation.",
       "live_execution_allowed": false,
-      "new_experiments": [
-        "challenge_rr_0p75",
-        "challenge_rr_1p25",
-        "challenge_rr_1p5",
-        "challenge_rr_1p75",
-        "challenge_rr_2p0",
-        "challenge_rr_2p25",
-        "challenge_rr_2p5",
-        "challenge_rr_3p0"
-      ],
+      "new_experiments": [],
       "champion_locked": "champion_momentum_break_rr_1p0",
       "promotion_requires_independent_validation": true,
       "autonomous_research_only": true
     },
-    "adaptive_experiments": [
-      "challenge_rr_0p75",
-      "challenge_rr_1p25",
-      "challenge_rr_1p5",
-      "challenge_rr_1p75",
-      "challenge_rr_2p0",
-      "challenge_rr_2p25",
-      "challenge_rr_2p5",
-      "challenge_rr_3p0"
-    ],
+    "adaptive_experiments": [],
     "errors_count": 0,
     "training_candidates": [
       {
-        "name": "rvol_0_8_adx_14",
-        "train_trades": 51,
-        "train_net": 15.6,
-        "train_profit_factor": 1.365,
-        "net_per_trade": 0.3059
-      },
-      {
-        "name": "rvol_0_8",
-        "train_trades": 48,
-        "train_net": 10.85,
-        "train_profit_factor": 1.263,
-        "net_per_trade": 0.226
-      },
-      {
         "name": "rvol_1_adx_14",
         "train_trades": 39,
-        "train_net": 6.34,
-        "train_profit_factor": 1.179,
-        "net_per_trade": 0.1626
+        "train_net": 9.06,
+        "train_profit_factor": 1.278,
+        "net_per_trade": 0.2323
+      },
+      {
+        "name": "orb_break",
+        "train_trades": 37,
+        "train_net": 6.61,
+        "train_profit_factor": 1.225,
+        "net_per_trade": 0.1786
+      },
+      {
+        "name": "rvol_0_8_adx_14",
+        "train_trades": 52,
+        "train_net": 6.82,
+        "train_profit_factor": 1.15,
+        "net_per_trade": 0.1312
       },
       {
         "name": "rvol_1_0",
         "train_trades": 37,
-        "train_net": 1.44,
-        "train_profit_factor": 1.042,
-        "net_per_trade": 0.0389
+        "train_net": 2.91,
+        "train_profit_factor": 1.09,
+        "net_per_trade": 0.0786
+      },
+      {
+        "name": "rvol_0_8",
+        "train_trades": 49,
+        "train_net": 2.06,
+        "train_profit_factor": 1.047,
+        "net_per_trade": 0.042
       }
     ],
     "constraints": "Research-only; propose falsifiable tests, no live trading or code execution",
     "questions": [
-      "Is there enough independent out-of-sample evidence?"
+      "Why were no adaptive variations generated?",
+      "Is there enough independent out-of-sample evidence?",
+      "What causes the baseline to lose after modeled costs?"
     ]
   },
   "ai_review": "Disabled (free rule-based mode; no OpenAI API requests)",
