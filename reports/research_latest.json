@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T14:01:00.413082+00:00",
+  "generated_utc": "2026-12-28T14:30:33.921528+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 209,
+  "coverage_pass": 210,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -187,15 +187,15 @@
   "results": {
     "baseline": {
       "train": {
-        "trades": 23,
+        "trades": 24,
         "wins": 9,
-        "win_rate": 39.13,
-        "net_profit": 0.54,
-        "profit_factor": 1.027,
+        "win_rate": 37.5,
+        "net_profit": -0.51,
+        "profit_factor": 0.977,
         "worst_single_symbol_drawdown_pct": 2.08,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 12,
+          "stop": 13,
           "target": 0
         }
       },
@@ -228,15 +228,15 @@
     },
     "rvol_1_0": {
       "train": {
-        "trades": 37,
+        "trades": 38,
         "wins": 15,
-        "win_rate": 40.54,
-        "net_profit": 1.44,
-        "profit_factor": 1.042,
+        "win_rate": 39.47,
+        "net_profit": 0.38,
+        "profit_factor": 1.011,
         "worst_single_symbol_drawdown_pct": 2.77,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 19,
+          "stop": 20,
           "target": 0
         }
       },
@@ -254,16 +254,15 @@
         }
       },
       "last_week": {
-        "trades": 4,
-        "wins": 1,
-        "win_rate": 25.0,
-        "net_profit": -0.53,
-        "profit_factor": 0.818,
+        "trades": 3,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net_profit": -2.91,
+        "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 1,
-          "target": 0
+          "stop": 1
         }
       },
       "symbols_completed": 14
@@ -271,23 +270,23 @@
     "rvol_0_8": {
       "train": {
         "trades": 48,
-        "wins": 22,
-        "win_rate": 45.83,
-        "net_profit": 10.85,
-        "profit_factor": 1.263,
-        "worst_single_symbol_drawdown_pct": 2.39,
+        "wins": 21,
+        "win_rate": 43.75,
+        "net_profit": 6.29,
+        "profit_factor": 1.149,
+        "worst_single_symbol_drawdown_pct": 2.41,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 23,
+          "stop": 24,
           "target": 0
         }
       },
       "holdout": {
-        "trades": 22,
-        "wins": 9,
-        "win_rate": 40.91,
-        "net_profit": 4.64,
-        "profit_factor": 1.266,
+        "trades": 21,
+        "wins": 8,
+        "win_rate": 38.1,
+        "net_profit": 4.49,
+        "profit_factor": 1.258,
         "worst_single_symbol_drawdown_pct": 1.17,
         "loss_reasons": {
           "session_close": 2,
@@ -296,31 +295,30 @@
         }
       },
       "last_week": {
-        "trades": 4,
-        "wins": 1,
-        "win_rate": 25.0,
-        "net_profit": -0.53,
-        "profit_factor": 0.818,
+        "trades": 3,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net_profit": -2.91,
+        "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 1,
-          "target": 0
+          "stop": 1
         }
       },
       "symbols_completed": 14
     },
     "adx_14": {
       "train": {
-        "trades": 24,
+        "trades": 25,
         "wins": 10,
-        "win_rate": 41.67,
-        "net_profit": 3.88,
-        "profit_factor": 1.187,
+        "win_rate": 40.0,
+        "net_profit": 2.82,
+        "profit_factor": 1.129,
         "worst_single_symbol_drawdown_pct": 2.08,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 12,
+          "stop": 13,
           "target": 0
         }
       },
@@ -353,15 +351,15 @@
     },
     "wick_0_05": {
       "train": {
-        "trades": 37,
+        "trades": 39,
         "wins": 14,
-        "win_rate": 37.84,
-        "net_profit": -10.74,
-        "profit_factor": 0.722,
+        "win_rate": 35.9,
+        "net_profit": -13.23,
+        "profit_factor": 0.678,
         "worst_single_symbol_drawdown_pct": 2.08,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 21,
+          "stop": 23,
           "target": 0
         }
       },
@@ -394,15 +392,15 @@
     },
     "rvol_1_adx_14": {
       "train": {
-        "trades": 39,
+        "trades": 40,
         "wins": 17,
-        "win_rate": 43.59,
-        "net_profit": 6.34,
-        "profit_factor": 1.179,
+        "win_rate": 42.5,
+        "net_profit": 5.28,
+        "profit_factor": 1.144,
         "worst_single_symbol_drawdown_pct": 3.0,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 19,
+          "stop": 20,
           "target": 0
         }
       },
@@ -420,31 +418,30 @@
         }
       },
       "last_week": {
-        "trades": 4,
-        "wins": 1,
-        "win_rate": 25.0,
-        "net_profit": -0.53,
-        "profit_factor": 0.818,
+        "trades": 3,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net_profit": -2.91,
+        "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 1,
-          "target": 0
+          "stop": 1
         }
       },
       "symbols_completed": 14
     },
     "wick_0_10": {
       "train": {
-        "trades": 52,
-        "wins": 22,
-        "win_rate": 42.31,
-        "net_profit": -3.76,
-        "profit_factor": 0.927,
-        "worst_single_symbol_drawdown_pct": 2.59,
+        "trades": 53,
+        "wins": 21,
+        "win_rate": 39.62,
+        "net_profit": -9.83,
+        "profit_factor": 0.818,
+        "worst_single_symbol_drawdown_pct": 2.61,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 27,
+          "stop": 29,
           "target": 0
         }
       },
@@ -462,11 +459,11 @@
         }
       },
       "last_week": {
-        "trades": 7,
-        "wins": 2,
-        "win_rate": 28.57,
-        "net_profit": -4.07,
-        "profit_factor": 0.364,
+        "trades": 6,
+        "wins": 1,
+        "win_rate": 16.67,
+        "net_profit": -4.9,
+        "profit_factor": 0.234,
         "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
           "session_close": 2,
@@ -478,23 +475,23 @@
     "rvol_0_8_adx_14": {
       "train": {
         "trades": 51,
-        "wins": 24,
-        "win_rate": 47.06,
-        "net_profit": 15.6,
-        "profit_factor": 1.365,
-        "worst_single_symbol_drawdown_pct": 2.38,
+        "wins": 23,
+        "win_rate": 45.1,
+        "net_profit": 11.04,
+        "profit_factor": 1.252,
+        "worst_single_symbol_drawdown_pct": 2.39,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 24,
+          "stop": 25,
           "target": 0
         }
       },
       "holdout": {
-        "trades": 25,
-        "wins": 9,
-        "win_rate": 36.0,
-        "net_profit": -1.78,
-        "profit_factor": 0.925,
+        "trades": 24,
+        "wins": 8,
+        "win_rate": 33.33,
+        "net_profit": -1.93,
+        "profit_factor": 0.918,
         "worst_single_symbol_drawdown_pct": 1.65,
         "loss_reasons": {
           "session_close": 2,
@@ -503,16 +500,15 @@
         }
       },
       "last_week": {
-        "trades": 5,
-        "wins": 1,
-        "win_rate": 20.0,
-        "net_profit": -2.94,
-        "profit_factor": 0.448,
+        "trades": 4,
+        "wins": 0,
+        "win_rate": 0.0,
+        "net_profit": -5.32,
+        "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.93,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 2,
-          "target": 0
+          "stop": 2
         }
       },
       "symbols_completed": 14
@@ -545,14 +541,15 @@
         }
       },
       "last_week": {
-        "trades": 2,
+        "trades": 3,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -0.66,
+        "net_profit": -2.91,
         "profit_factor": 0.0,
-        "worst_single_symbol_drawdown_pct": 0.12,
+        "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
-          "session_close": 2
+          "session_close": 2,
+          "stop": 1
         }
       },
       "symbols_completed": 14
@@ -600,15 +597,15 @@
     },
     "orb_break": {
       "train": {
-        "trades": 39,
+        "trades": 38,
         "wins": 18,
-        "win_rate": 46.15,
-        "net_profit": -0.29,
-        "profit_factor": 0.992,
+        "win_rate": 47.37,
+        "net_profit": 1.51,
+        "profit_factor": 1.047,
         "worst_single_symbol_drawdown_pct": 1.62,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 18,
+          "stop": 17,
           "target": 0
         }
       },
@@ -626,11 +623,11 @@
         }
       },
       "last_week": {
-        "trades": 5,
-        "wins": 3,
-        "win_rate": 60.0,
-        "net_profit": 1.17,
-        "profit_factor": 1.56,
+        "trades": 4,
+        "wins": 2,
+        "win_rate": 50.0,
+        "net_profit": 0.34,
+        "profit_factor": 1.163,
         "worst_single_symbol_drawdown_pct": 0.4,
         "loss_reasons": {
           "session_close": 1,
@@ -644,38 +641,38 @@
         "trades": 40,
         "wins": 17,
         "win_rate": 42.5,
-        "net_profit": -12.5,
-        "profit_factor": 0.707,
-        "worst_single_symbol_drawdown_pct": 1.84,
+        "net_profit": -10.32,
+        "profit_factor": 0.745,
+        "worst_single_symbol_drawdown_pct": 1.9,
         "loss_reasons": {
-          "session_close": 0,
-          "stop": 23,
+          "session_close": 1,
+          "stop": 22,
           "target": 0
         }
       },
       "holdout": {
-        "trades": 16,
+        "trades": 15,
         "wins": 4,
-        "win_rate": 25.0,
-        "net_profit": -7.21,
-        "profit_factor": 0.608,
+        "win_rate": 26.67,
+        "net_profit": -5.57,
+        "profit_factor": 0.667,
         "worst_single_symbol_drawdown_pct": 1.19,
         "loss_reasons": {
           "session_close": 1,
-          "stop": 11,
+          "stop": 10,
           "target": 0
         }
       },
       "last_week": {
-        "trades": 4,
+        "trades": 3,
         "wins": 0,
         "win_rate": 0.0,
-        "net_profit": -5.28,
+        "net_profit": -3.47,
         "profit_factor": 0.0,
         "worst_single_symbol_drawdown_pct": 0.47,
         "loss_reasons": {
           "session_close": 1,
-          "stop": 3
+          "stop": 2
         }
       },
       "symbols_completed": 14
@@ -685,8 +682,8 @@
         "trades": 26,
         "wins": 11,
         "win_rate": 42.31,
-        "net_profit": -2.54,
-        "profit_factor": 0.903,
+        "net_profit": -1.47,
+        "profit_factor": 0.941,
         "worst_single_symbol_drawdown_pct": 1.32,
         "loss_reasons": {
           "session_close": 2,
@@ -726,12 +723,12 @@
         "trades": 130,
         "wins": 50,
         "win_rate": 38.46,
-        "net_profit": -37.48,
-        "profit_factor": 0.731,
-        "worst_single_symbol_drawdown_pct": 4.01,
+        "net_profit": -33.47,
+        "profit_factor": 0.752,
+        "worst_single_symbol_drawdown_pct": 4.04,
         "loss_reasons": {
-          "session_close": 8,
-          "stop": 72,
+          "session_close": 10,
+          "stop": 70,
           "target": 0
         }
       },
@@ -749,11 +746,11 @@
         }
       },
       "last_week": {
-        "trades": 10,
-        "wins": 3,
-        "win_rate": 30.0,
-        "net_profit": -3.07,
-        "profit_factor": 0.587,
+        "trades": 9,
+        "wins": 2,
+        "win_rate": 22.22,
+        "net_profit": -3.9,
+        "profit_factor": 0.475,
         "worst_single_symbol_drawdown_pct": 0.45,
         "loss_reasons": {
           "session_close": 3,
@@ -765,12 +762,12 @@
     },
     "champion_momentum_break_rr_1p0": {
       "train": {
-        "trades": 138,
-        "wins": 67,
-        "win_rate": 48.55,
-        "net_profit": -19.57,
-        "profit_factor": 0.844,
-        "worst_single_symbol_drawdown_pct": 3.01,
+        "trades": 140,
+        "wins": 69,
+        "win_rate": 49.29,
+        "net_profit": -15.87,
+        "profit_factor": 0.873,
+        "worst_single_symbol_drawdown_pct": 3.02,
         "loss_reasons": {
           "session_close": 5,
           "stop": 66,
@@ -791,11 +788,11 @@
         }
       },
       "last_week": {
-        "trades": 11,
-        "wins": 4,
-        "win_rate": 36.36,
-        "net_profit": -3.34,
-        "profit_factor": 0.656,
+        "trades": 10,
+        "wins": 3,
+        "win_rate": 30.0,
+        "net_profit": -5.05,
+        "profit_factor": 0.48,
         "worst_single_symbol_drawdown_pct": 0.46,
         "loss_reasons": {
           "session_close": 2,
@@ -807,15 +804,15 @@
     },
     "atr_stop_025": {
       "train": {
-        "trades": 19,
+        "trades": 20,
         "wins": 8,
-        "win_rate": 42.11,
-        "net_profit": 1.32,
-        "profit_factor": 1.08,
+        "win_rate": 40.0,
+        "net_profit": 0.11,
+        "profit_factor": 1.007,
         "worst_single_symbol_drawdown_pct": 1.34,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 9,
+          "stop": 10,
           "target": 0
         }
       },
@@ -847,15 +844,15 @@
     },
     "atr_stop_050": {
       "train": {
-        "trades": 17,
+        "trades": 18,
         "wins": 8,
-        "win_rate": 47.06,
-        "net_profit": 2.08,
-        "profit_factor": 1.13,
+        "win_rate": 44.44,
+        "net_profit": 0.73,
+        "profit_factor": 1.042,
         "worst_single_symbol_drawdown_pct": 1.11,
         "loss_reasons": {
           "session_close": 1,
-          "stop": 8,
+          "stop": 9,
           "target": 0
         }
       },
@@ -1137,12 +1134,12 @@
     "caveat": "Historical same-symbol holdout is a diagnostic comparison, not an independent prospective validation."
   },
   "champion_train": {
-    "trades": 138,
-    "wins": 67,
-    "win_rate": 48.55,
-    "net_profit": -19.57,
-    "profit_factor": 0.844,
-    "worst_single_symbol_drawdown_pct": 3.01,
+    "trades": 140,
+    "wins": 69,
+    "win_rate": 49.29,
+    "net_profit": -15.87,
+    "profit_factor": 0.873,
+    "worst_single_symbol_drawdown_pct": 3.02,
     "loss_reasons": {
       "session_close": 5,
       "stop": 66,
@@ -1169,51 +1166,51 @@
     "method": "Current training snapshot only; overlapping runs not accumulated",
     "training_totals": {
       "baseline": {
-        "trades": 23,
+        "trades": 24,
         "wins": 9,
-        "net_profit": 0.54,
+        "net_profit": -0.51,
         "batches": 1
       },
       "rvol_1_0": {
-        "trades": 37,
+        "trades": 38,
         "wins": 15,
-        "net_profit": 1.44,
+        "net_profit": 0.38,
         "batches": 1
       },
       "rvol_0_8": {
         "trades": 48,
-        "wins": 22,
-        "net_profit": 10.85,
+        "wins": 21,
+        "net_profit": 6.29,
         "batches": 1
       },
       "adx_14": {
-        "trades": 24,
+        "trades": 25,
         "wins": 10,
-        "net_profit": 3.88,
+        "net_profit": 2.82,
         "batches": 1
       },
       "wick_0_05": {
-        "trades": 37,
+        "trades": 39,
         "wins": 14,
-        "net_profit": -10.74,
+        "net_profit": -13.23,
         "batches": 1
       },
       "rvol_1_adx_14": {
-        "trades": 39,
+        "trades": 40,
         "wins": 17,
-        "net_profit": 6.34,
+        "net_profit": 5.28,
         "batches": 1
       },
       "wick_0_10": {
-        "trades": 52,
-        "wins": 22,
-        "net_profit": -3.76,
+        "trades": 53,
+        "wins": 21,
+        "net_profit": -9.83,
         "batches": 1
       },
       "rvol_0_8_adx_14": {
         "trades": 51,
-        "wins": 24,
-        "net_profit": 15.6,
+        "wins": 23,
+        "net_profit": 11.04,
         "batches": 1
       },
       "adx_22": {
@@ -1229,45 +1226,45 @@
         "batches": 1
       },
       "orb_break": {
-        "trades": 39,
+        "trades": 38,
         "wins": 18,
-        "net_profit": -0.29,
+        "net_profit": 1.51,
         "batches": 1
       },
       "vwap_reclaim": {
         "trades": 40,
         "wins": 17,
-        "net_profit": -12.5,
+        "net_profit": -10.32,
         "batches": 1
       },
       "ema9_pullback": {
         "trades": 26,
         "wins": 11,
-        "net_profit": -2.54,
+        "net_profit": -1.47,
         "batches": 1
       },
       "momentum_break": {
         "trades": 130,
         "wins": 50,
-        "net_profit": -37.48,
+        "net_profit": -33.47,
         "batches": 1
       },
       "champion_momentum_break_rr_1p0": {
-        "trades": 138,
-        "wins": 67,
-        "net_profit": -19.57,
+        "trades": 140,
+        "wins": 69,
+        "net_profit": -15.87,
         "batches": 1
       },
       "atr_stop_025": {
-        "trades": 19,
+        "trades": 20,
         "wins": 8,
-        "net_profit": 1.32,
+        "net_profit": 0.11,
         "batches": 1
       },
       "atr_stop_050": {
-        "trades": 17,
+        "trades": 18,
         "wins": 8,
-        "net_profit": 2.08,
+        "net_profit": 0.73,
         "batches": 1
       },
       "body_60": {
@@ -1535,24 +1532,15 @@
     },
     "rvol_0_8": {
       "initial_cash": 500.0,
-      "ending_cash": 507.14,
-      "net_profit": 7.14,
-      "trades": 15,
-      "wins": 7,
-      "win_rate": 46.67,
+      "ending_cash": 506.99,
+      "net_profit": 6.99,
+      "trades": 14,
+      "wins": 6,
+      "win_rate": 42.86,
       "skipped_overlapping_or_unaffordable": 7,
       "max_drawdown_pct": 0.64,
       "target_1000_reached": false,
       "trade_log": [
-        {
-          "symbol": "HOOD",
-          "entry_time": "2026-12-02 11:05:00-05:00",
-          "exit_time": "2026-12-02 15:55:00-05:00",
-          "side": "CALL",
-          "shares": 3,
-          "net_pnl": 0.15,
-          "ending_cash": 500.15
-        },
         {
           "symbol": "AAPL",
           "entry_time": "2026-12-03 09:50:00-05:00",
@@ -1560,7 +1548,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.83,
-          "ending_cash": 498.32
+          "ending_cash": 498.17
         },
         {
           "symbol": "IWM",
@@ -1569,7 +1557,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": 1.29,
-          "ending_cash": 499.61
+          "ending_cash": 499.46
         },
         {
           "symbol": "MSTR",
@@ -1578,7 +1566,7 @@
           "side": "PUT",
           "shares": 5,
           "net_pnl": 3.43,
-          "ending_cash": 503.04
+          "ending_cash": 502.89
         },
         {
           "symbol": "COIN",
@@ -1587,7 +1575,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.37,
-          "ending_cash": 501.67
+          "ending_cash": 501.52
         },
         {
           "symbol": "MSFT",
@@ -1596,7 +1584,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.87,
-          "ending_cash": 499.8
+          "ending_cash": 499.65
         },
         {
           "symbol": "NVDA",
@@ -1605,7 +1593,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": 3.66,
-          "ending_cash": 503.46
+          "ending_cash": 503.31
         },
         {
           "symbol": "IWM",
@@ -1614,7 +1602,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.66,
-          "ending_cash": 502.8
+          "ending_cash": 502.65
         },
         {
           "symbol": "HOOD",
@@ -1623,7 +1611,7 @@
           "side": "PUT",
           "shares": 2,
           "net_pnl": 3.5,
-          "ending_cash": 506.3
+          "ending_cash": 506.15
         },
         {
           "symbol": "COIN",
@@ -1632,7 +1620,7 @@
           "side": "PUT",
           "shares": 2,
           "net_pnl": -1.73,
-          "ending_cash": 504.57
+          "ending_cash": 504.42
         },
         {
           "symbol": "NVDA",
@@ -1641,7 +1629,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": 3.42,
-          "ending_cash": 507.99
+          "ending_cash": 507.84
         },
         {
           "symbol": "AAPL",
@@ -1650,7 +1638,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.9,
-          "ending_cash": 507.09
+          "ending_cash": 506.94
         },
         {
           "symbol": "COIN",
@@ -1659,7 +1647,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": 2.38,
-          "ending_cash": 509.47
+          "ending_cash": 509.32
         },
         {
           "symbol": "MSFT",
@@ -1668,7 +1656,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -2.25,
-          "ending_cash": 507.22
+          "ending_cash": 507.07
         },
         {
           "symbol": "COIN",
@@ -1677,7 +1665,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.08,
-          "ending_cash": 507.14
+          "ending_cash": 506.99
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
@@ -2154,24 +2142,15 @@
     },
     "rvol_0_8_adx_14": {
       "initial_cash": 500.0,
-      "ending_cash": 500.73,
-      "net_profit": 0.73,
-      "trades": 18,
-      "wins": 7,
-      "win_rate": 38.89,
+      "ending_cash": 500.58,
+      "net_profit": 0.58,
+      "trades": 17,
+      "wins": 6,
+      "win_rate": 35.29,
       "skipped_overlapping_or_unaffordable": 7,
       "max_drawdown_pct": 0.98,
       "target_1000_reached": false,
       "trade_log": [
-        {
-          "symbol": "HOOD",
-          "entry_time": "2026-12-02 11:05:00-05:00",
-          "exit_time": "2026-12-02 15:55:00-05:00",
-          "side": "CALL",
-          "shares": 3,
-          "net_pnl": 0.15,
-          "ending_cash": 500.15
-        },
         {
           "symbol": "AAPL",
           "entry_time": "2026-12-03 09:50:00-05:00",
@@ -2179,7 +2158,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.83,
-          "ending_cash": 498.32
+          "ending_cash": 498.17
         },
         {
           "symbol": "IWM",
@@ -2188,7 +2167,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": 1.29,
-          "ending_cash": 499.61
+          "ending_cash": 499.46
         },
         {
           "symbol": "MSTR",
@@ -2197,7 +2176,7 @@
           "side": "PUT",
           "shares": 5,
           "net_pnl": 3.43,
-          "ending_cash": 503.04
+          "ending_cash": 502.89
         },
         {
           "symbol": "COIN",
@@ -2206,7 +2185,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.37,
-          "ending_cash": 501.67
+          "ending_cash": 501.52
         },
         {
           "symbol": "MSFT",
@@ -2215,7 +2194,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -1.87,
-          "ending_cash": 499.8
+          "ending_cash": 499.65
         },
         {
           "symbol": "PLTR",
@@ -2224,7 +2203,7 @@
           "side": "CALL",
           "shares": 2,
           "net_pnl": -1.69,
-          "ending_cash": 498.11
+          "ending_cash": 497.96
         },
         {
           "symbol": "NVDA",
@@ -2233,7 +2212,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": 3.66,
-          "ending_cash": 501.77
+          "ending_cash": 501.62
         },
         {
           "symbol": "IWM",
@@ -2242,7 +2221,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.66,
-          "ending_cash": 501.11
+          "ending_cash": 500.96
         },
         {
           "symbol": "NVDA",
@@ -2251,7 +2230,7 @@
           "side": "PUT",
           "shares": 2,
           "net_pnl": -2.32,
-          "ending_cash": 498.79
+          "ending_cash": 498.64
         },
         {
           "symbol": "HOOD",
@@ -2260,7 +2239,7 @@
           "side": "PUT",
           "shares": 2,
           "net_pnl": 3.5,
-          "ending_cash": 502.29
+          "ending_cash": 502.14
         },
         {
           "symbol": "COIN",
@@ -2269,7 +2248,7 @@
           "side": "PUT",
           "shares": 2,
           "net_pnl": -1.73,
-          "ending_cash": 500.56
+          "ending_cash": 500.41
         },
         {
           "symbol": "NVDA",
@@ -2278,7 +2257,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": 3.42,
-          "ending_cash": 503.98
+          "ending_cash": 503.83
         },
         {
           "symbol": "AAPL",
@@ -2287,7 +2266,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.9,
-          "ending_cash": 503.08
+          "ending_cash": 502.93
         },
         {
           "symbol": "COIN",
@@ -2296,7 +2275,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": 2.38,
-          "ending_cash": 505.46
+          "ending_cash": 505.31
         },
         {
           "symbol": "MSFT",
@@ -2305,7 +2284,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -2.25,
-          "ending_cash": 503.21
+          "ending_cash": 503.06
         },
         {
           "symbol": "MSFT",
@@ -2314,7 +2293,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -2.4,
-          "ending_cash": 500.81
+          "ending_cash": 500.66
         },
         {
           "symbol": "COIN",
@@ -2323,7 +2302,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.08,
-          "ending_cash": 500.73
+          "ending_cash": 500.58
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
@@ -2633,24 +2612,15 @@
     },
     "vwap_reclaim": {
       "initial_cash": 500.0,
-      "ending_cash": 498.95,
-      "net_profit": -1.05,
-      "trades": 11,
+      "ending_cash": 500.58,
+      "net_profit": 0.58,
+      "trades": 10,
       "wins": 3,
-      "win_rate": 27.27,
+      "win_rate": 30.0,
       "skipped_overlapping_or_unaffordable": 5,
-      "max_drawdown_pct": 1.2,
+      "max_drawdown_pct": 0.88,
       "target_1000_reached": false,
       "trade_log": [
-        {
-          "symbol": "NVDA",
-          "entry_time": "2026-12-02 10:00:00-05:00",
-          "exit_time": "2026-12-02 11:15:00-05:00",
-          "side": "PUT",
-          "shares": 1,
-          "net_pnl": -1.63,
-          "ending_cash": 498.37
-        },
         {
           "symbol": "COIN",
           "entry_time": "2026-12-03 09:45:00-05:00",
@@ -2658,7 +2628,7 @@
           "side": "PUT",
           "shares": 1,
           "net_pnl": -2.44,
-          "ending_cash": 495.93
+          "ending_cash": 497.56
         },
         {
           "symbol": "IWM",
@@ -2667,7 +2637,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.92,
-          "ending_cash": 495.01
+          "ending_cash": 496.64
         },
         {
           "symbol": "IWM",
@@ -2676,7 +2646,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -1.03,
-          "ending_cash": 493.98
+          "ending_cash": 495.61
         },
         {
           "symbol": "HOOD",
@@ -2685,7 +2655,7 @@
           "side": "CALL",
           "shares": 2,
           "net_pnl": 2.96,
-          "ending_cash": 496.94
+          "ending_cash": 498.57
         },
         {
           "symbol": "TSLA",
@@ -2694,7 +2664,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -1.39,
-          "ending_cash": 495.55
+          "ending_cash": 497.18
         },
         {
           "symbol": "NVDA",
@@ -2703,7 +2673,7 @@
           "side": "PUT",
           "shares": 3,
           "net_pnl": 3.04,
-          "ending_cash": 498.59
+          "ending_cash": 500.22
         },
         {
           "symbol": "HOOD",
@@ -2712,7 +2682,7 @@
           "side": "CALL",
           "shares": 2,
           "net_pnl": 3.31,
-          "ending_cash": 501.9
+          "ending_cash": 503.53
         },
         {
           "symbol": "MSFT",
@@ -2721,7 +2691,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -1.81,
-          "ending_cash": 500.09
+          "ending_cash": 501.72
         },
         {
           "symbol": "IWM",
@@ -2730,7 +2700,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.56,
-          "ending_cash": 499.53
+          "ending_cash": 501.16
         },
         {
           "symbol": "HOOD",
@@ -2739,7 +2709,7 @@
           "side": "CALL",
           "shares": 1,
           "net_pnl": -0.58,
-          "ending_cash": 498.95
+          "ending_cash": 500.58
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
@@ -3809,30 +3779,37 @@
     {
       "name": "rvol_0_8_adx_14",
       "train_trades": 51,
-      "train_net": 15.6,
-      "train_profit_factor": 1.365,
-      "net_per_trade": 0.3059
+      "train_net": 11.04,
+      "train_profit_factor": 1.252,
+      "net_per_trade": 0.2165
+    },
+    {
+      "name": "rvol_1_adx_14",
+      "train_trades": 40,
+      "train_net": 5.28,
+      "train_profit_factor": 1.144,
+      "net_per_trade": 0.132
     },
     {
       "name": "rvol_0_8",
       "train_trades": 48,
-      "train_net": 10.85,
-      "train_profit_factor": 1.263,
-      "net_per_trade": 0.226
+      "train_net": 6.29,
+      "train_profit_factor": 1.149,
+      "net_per_trade": 0.131
     },
     {
-      "name": "rvol_1_adx_14",
-      "train_trades": 39,
-      "train_net": 6.34,
-      "train_profit_factor": 1.179,
-      "net_per_trade": 0.1626
+      "name": "orb_break",
+      "train_trades": 38,
+      "train_net": 1.51,
+      "train_profit_factor": 1.047,
+      "net_per_trade": 0.0397
     },
     {
       "name": "rvol_1_0",
-      "train_trades": 37,
-      "train_net": 1.44,
-      "train_profit_factor": 1.042,
-      "net_per_trade": 0.0389
+      "train_trades": 38,
+      "train_net": 0.38,
+      "train_profit_factor": 1.011,
+      "net_per_trade": 0.01
     }
   ],
   "questions": [
