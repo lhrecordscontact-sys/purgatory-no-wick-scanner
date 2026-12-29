@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T15:30:57.151344+00:00",
+  "generated_utc": "2026-12-29T16:00:20.039086+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 261,
+  "coverage_pass": 262,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -728,26 +728,26 @@
       },
       "holdout": {
         "trades": 61,
-        "wins": 29,
-        "win_rate": 47.54,
-        "net_profit": 10.66,
-        "profit_factor": 1.222,
+        "wins": 30,
+        "win_rate": 49.18,
+        "net_profit": 12.7,
+        "profit_factor": 1.268,
         "worst_single_symbol_drawdown_pct": 1.84,
         "loss_reasons": {
-          "session_close": 5,
+          "session_close": 4,
           "stop": 27,
           "target": 0
         }
       },
       "last_week": {
         "trades": 9,
-        "wins": 2,
-        "win_rate": 22.22,
-        "net_profit": -1.93,
-        "profit_factor": 0.647,
+        "wins": 3,
+        "win_rate": 33.33,
+        "net_profit": 0.11,
+        "profit_factor": 1.023,
         "worst_single_symbol_drawdown_pct": 0.39,
         "loss_reasons": {
-          "session_close": 4,
+          "session_close": 3,
           "stop": 3,
           "target": 0
         }
@@ -770,26 +770,26 @@
       },
       "holdout": {
         "trades": 64,
-        "wins": 32,
-        "win_rate": 50.0,
-        "net_profit": -2.09,
-        "profit_factor": 0.959,
+        "wins": 33,
+        "win_rate": 51.56,
+        "net_profit": -0.05,
+        "profit_factor": 0.999,
         "worst_single_symbol_drawdown_pct": 2.06,
         "loss_reasons": {
-          "session_close": 4,
+          "session_close": 3,
           "stop": 28,
           "target": 0
         }
       },
       "last_week": {
         "trades": 10,
-        "wins": 3,
-        "win_rate": 30.0,
-        "net_profit": -3.08,
-        "profit_factor": 0.602,
-        "worst_single_symbol_drawdown_pct": 0.59,
+        "wins": 4,
+        "win_rate": 40.0,
+        "net_profit": -1.04,
+        "profit_factor": 0.852,
+        "worst_single_symbol_drawdown_pct": 0.46,
         "loss_reasons": {
-          "session_close": 3,
+          "session_close": 2,
           "stop": 4,
           "target": 0
         }
@@ -1141,13 +1141,13 @@
   },
   "champion_holdout_diagnostic": {
     "trades": 64,
-    "wins": 32,
-    "win_rate": 50.0,
-    "net_profit": -2.09,
-    "profit_factor": 0.959,
+    "wins": 33,
+    "win_rate": 51.56,
+    "net_profit": -0.05,
+    "profit_factor": 0.999,
     "worst_single_symbol_drawdown_pct": 2.06,
     "loss_reasons": {
-      "session_close": 4,
+      "session_close": 3,
       "stop": 28,
       "target": 0
     }
@@ -2776,13 +2776,13 @@
     },
     "momentum_break": {
       "initial_cash": 500.0,
-      "ending_cash": 507.1,
-      "net_profit": 7.1,
+      "ending_cash": 509.14,
+      "net_profit": 9.14,
       "trades": 24,
-      "wins": 11,
-      "win_rate": 45.83,
+      "wins": 12,
+      "win_rate": 50.0,
       "skipped_overlapping_or_unaffordable": 37,
-      "max_drawdown_pct": 0.68,
+      "max_drawdown_pct": 0.54,
       "target_1000_reached": false,
       "trade_log": [
         {
@@ -2995,22 +2995,22 @@
         {
           "symbol": "MSTR",
           "entry_time": "2026-12-29 10:25:00-05:00",
-          "exit_time": "2026-12-29 10:40:00-05:00",
+          "exit_time": "2026-12-29 11:10:00-05:00",
           "side": "PUT",
           "shares": 2,
-          "net_pnl": -0.69,
-          "ending_cash": 507.1
+          "net_pnl": 1.35,
+          "ending_cash": 509.14
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
     },
     "champion_momentum_break_rr_1p0": {
       "initial_cash": 500.0,
-      "ending_cash": 502.69,
-      "net_profit": 2.69,
+      "ending_cash": 504.73,
+      "net_profit": 4.73,
       "trades": 26,
-      "wins": 14,
-      "win_rate": 53.85,
+      "wins": 15,
+      "win_rate": 57.69,
       "skipped_overlapping_or_unaffordable": 38,
       "max_drawdown_pct": 0.61,
       "target_1000_reached": false,
@@ -3243,11 +3243,11 @@
         {
           "symbol": "MSTR",
           "entry_time": "2026-12-29 10:25:00-05:00",
-          "exit_time": "2026-12-29 10:40:00-05:00",
+          "exit_time": "2026-12-29 11:10:00-05:00",
           "side": "PUT",
           "shares": 2,
-          "net_pnl": -0.69,
-          "ending_cash": 502.69
+          "net_pnl": 1.35,
+          "ending_cash": 504.73
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
