@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T02:00:47.279362+00:00",
+  "generated_utc": "2026-12-31T02:30:05.165324+00:00",
   "universe_mode": "FOCUSED_14",
   "mode": "RESEARCH_ONLY",
   "execution_enabled": false,
@@ -8,7 +8,7 @@
   "universe_size": 14,
   "universe_errors": {},
   "batch_offset": 0,
-  "coverage_pass": 333,
+  "coverage_pass": 334,
   "coverage_completed_in_pass": 14,
   "coverage_remaining_in_pass": 0,
   "symbols_requested": 14,
@@ -611,27 +611,28 @@
         }
       },
       "holdout": {
-        "trades": 22,
-        "wins": 15,
-        "win_rate": 68.18,
-        "net_profit": 18.33,
-        "profit_factor": 2.896,
+        "trades": 21,
+        "wins": 13,
+        "win_rate": 61.9,
+        "net_profit": 13.19,
+        "profit_factor": 2.227,
         "worst_single_symbol_drawdown_pct": 0.65,
         "loss_reasons": {
           "session_close": 1,
-          "stop": 6,
+          "stop": 7,
           "target": 0
         }
       },
       "last_week": {
-        "trades": 7,
-        "wins": 6,
-        "win_rate": 85.71,
-        "net_profit": 9.73,
-        "profit_factor": 122.625,
-        "worst_single_symbol_drawdown_pct": 0.02,
+        "trades": 6,
+        "wins": 4,
+        "win_rate": 66.67,
+        "net_profit": 4.59,
+        "profit_factor": 4.957,
+        "worst_single_symbol_drawdown_pct": 0.22,
         "loss_reasons": {
           "session_close": 1,
+          "stop": 1,
           "target": 0
         }
       },
@@ -736,27 +737,27 @@
       },
       "holdout": {
         "trades": 62,
-        "wins": 30,
-        "win_rate": 48.39,
-        "net_profit": 9.75,
-        "profit_factor": 1.201,
+        "wins": 29,
+        "win_rate": 46.77,
+        "net_profit": 7.14,
+        "profit_factor": 1.144,
         "worst_single_symbol_drawdown_pct": 1.85,
         "loss_reasons": {
           "session_close": 5,
-          "stop": 27,
+          "stop": 28,
           "target": 0
         }
       },
       "last_week": {
         "trades": 11,
-        "wins": 4,
-        "win_rate": 36.36,
-        "net_profit": -0.87,
-        "profit_factor": 0.871,
+        "wins": 3,
+        "win_rate": 27.27,
+        "net_profit": -3.47,
+        "profit_factor": 0.555,
         "worst_single_symbol_drawdown_pct": 0.46,
         "loss_reasons": {
           "session_close": 4,
-          "stop": 3,
+          "stop": 4,
           "target": 0
         }
       },
@@ -778,27 +779,27 @@
       },
       "holdout": {
         "trades": 66,
-        "wins": 35,
-        "win_rate": 53.03,
-        "net_profit": -0.18,
-        "profit_factor": 0.996,
+        "wins": 34,
+        "win_rate": 51.52,
+        "net_profit": -2.25,
+        "profit_factor": 0.957,
         "worst_single_symbol_drawdown_pct": 2.07,
         "loss_reasons": {
           "session_close": 3,
-          "stop": 28,
+          "stop": 29,
           "target": 0
         }
       },
       "last_week": {
         "trades": 13,
-        "wins": 7,
-        "win_rate": 53.85,
-        "net_profit": -0.16,
-        "profit_factor": 0.983,
+        "wins": 6,
+        "win_rate": 46.15,
+        "net_profit": -2.23,
+        "profit_factor": 0.776,
         "worst_single_symbol_drawdown_pct": 0.46,
         "loss_reasons": {
           "session_close": 2,
-          "stop": 4,
+          "stop": 5,
           "target": 0
         }
       },
@@ -1154,14 +1155,14 @@
   },
   "champion_holdout_diagnostic": {
     "trades": 66,
-    "wins": 35,
-    "win_rate": 53.03,
-    "net_profit": -0.18,
-    "profit_factor": 0.996,
+    "wins": 34,
+    "win_rate": 51.52,
+    "net_profit": -2.25,
+    "profit_factor": 0.957,
     "worst_single_symbol_drawdown_pct": 2.07,
     "loss_reasons": {
       "session_close": 3,
-      "stop": 28,
+      "stop": 29,
       "target": 0
     }
   },
@@ -2541,11 +2542,11 @@
     },
     "orb_break": {
       "initial_cash": 500.0,
-      "ending_cash": 507.64,
-      "net_profit": 7.64,
-      "trades": 15,
-      "wins": 10,
-      "win_rate": 66.67,
+      "ending_cash": 506.12,
+      "net_profit": 6.12,
+      "trades": 14,
+      "wins": 9,
+      "win_rate": 64.29,
       "skipped_overlapping_or_unaffordable": 7,
       "max_drawdown_pct": 0.62,
       "target_1000_reached": false,
@@ -2675,15 +2676,6 @@
           "shares": 1,
           "net_pnl": 0.8,
           "ending_cash": 506.12
-        },
-        {
-          "symbol": "AAPL",
-          "entry_time": "2026-12-30 10:40:00-05:00",
-          "exit_time": "2026-12-30 12:50:00-05:00",
-          "side": "PUT",
-          "shares": 1,
-          "net_pnl": 1.52,
-          "ending_cash": 507.64
         }
       ],
       "caveat": "Single $500 cash-constrained sequential stock-signal proxy, including backtest fees/slippage; shorts are hypothetical, not executable cash-account trades; NOT options pricing or validated live returns. Batch only, not entire universe."
